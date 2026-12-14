@@ -1,6 +1,6 @@
 # what-next
 
-**Type `/next` when you don't know what to do.** Your AI assistant gathers every open task it knows about,
+**Type `/what-next` when you don't know what to do.** Your AI assistant gathers every open task it knows about,
 asks how much time you have, and gives you a ranked list where each task comes with its exact first step.
 
 It reads (never writes):
@@ -11,7 +11,7 @@ It reads (never writes):
 ## Example
 
 ```
-You:  /next
+You:  /what-next
 AI:   How much time do you have? a) 15 min b) 1 hour c) whole evening d) away from the computer
       Is anything already being worked on right now?
 You:  b, the Blog is being worked on in another chat
@@ -31,17 +31,17 @@ AI:   **Needs your yes:**
 
 ## Install
 
-**Claude Code** (skill): copy the `skills/next` folder into `~/.claude/skills/` (all projects) or
-`.claude/skills/` (one project). Start a new chat and type `/next`.
+**Claude Code** (skill): copy the `skills/what-next` folder into `~/.claude/skills/` (all projects) or
+`.claude/skills/` (one project). Start a new chat and type `/what-next`.
 
 ```
 git clone https://github.com/Bighuat/what-next
-cp -r what-next/skills/next ~/.claude/skills/
+cp -r what-next/skills/what-next ~/.claude/skills/
 ```
 
-**Claude.ai / Claude desktop:** zip the `skills/next` folder and upload it under Settings > Capabilities > Skills.
+**Claude.ai / Claude desktop:** zip the `skills/what-next` folder and upload it under Settings > Capabilities > Skills.
 
-**Other tools that support Agent Skills (`SKILL.md`):** put `skills/next` in that tool's skills folder.
+**Other tools that support Agent Skills (`SKILL.md`):** put `skills/what-next` in that tool's skills folder.
 
 **ChatGPT, Gemini or anything else:** paste [`prompt.md`](prompt.md) into the chat or your custom instructions.
 

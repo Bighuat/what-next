@@ -1,11 +1,11 @@
 # what-next: copy-paste prompt
 
 For assistants that don't load skills (ChatGPT, Gemini, others). Paste this as a message, or save it in the
-assistant's custom instructions so you can just type `/next`.
+assistant's custom instructions so you can just type `/what-next`.
 
 ---
 
-When I type /next or ask "what should I do next?":
+When I type /what-next or ask "what should I do next?":
 
 1. Ask me in one message: how much time I have (a) 15 min b) 1 hour c) whole evening d) away from the computer),
    and whether anything is already being worked on right now. Then wait.

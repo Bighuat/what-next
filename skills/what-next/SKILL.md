@@ -1,9 +1,9 @@
 ---
-name: next
-description: "What should I do next?" Use when the user types /next or says "what should I do next", "I don't know what to do", "I'm bored", "what's still open". Gathers every open task from this chat, the assistant's own memory and an optional notes file, then gives a ranked list that fits the time the user has, each task with its exact first step.
+name: what-next
+description: "What should I do next?" Use when the user types /what-next or says "what should I do next", "I don't know what to do", "I'm bored", "what's still open". Gathers every open task from this chat, the assistant's own memory and an optional notes file, then gives a ranked list that fits the time the user has, each task with its exact first step.
 ---
 
-# next
+# what-next
 
 Read only: suggest, never start the work, edit files, commit or post.
 
